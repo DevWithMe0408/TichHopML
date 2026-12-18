@@ -1,0 +1,29 @@
+### Python ###
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+### Environment & Secrets ###
+.env
+.env.*
+*.local
+*.pem
+*.key
+
+### IDE & OS ###
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+
+### Agent & Design Docs ###
+.claude/
+CLAUDE.md
+AGENTS.md
+doc/
